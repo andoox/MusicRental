@@ -145,13 +145,18 @@ git clone https://github.com/your-username/music-rental-android.git
 * Android Emulator
   or
 * Physical Android device
+  
 ---
+
 # Author
 
 **Do Thanh An**
 Student ID: 104182588
+
 ---
+
 # License
 
 This project is developed for educational purposes.
+
 ---
