@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    card_view:cardCornerRadius="8dp"
+    card_view:cardElevation="4dp"
+    android:layout_margin="8dp"
+    card_view:cardBackgroundColor="@color/cardBackgroundColor">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgInstrument"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/instrument_image_desc"/>
+
+        <TextView
+            android:id="@+id/tvInstrumentName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimaryColor"
+            android:layout_marginTop="8dp"/>
+
+        <RatingBar
+            android:id="@+id/ratingInstrument"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="0.5"
+            android:isIndicator="true"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvPricePerMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/colorAccent"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Hiển thị số tuần thuê -->
+        <TextView
+            android:id="@+id/tvRentalDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Duration: 1 week"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Hiển thị thương hiệu đã chọn -->
+        <TextView
+            android:id="@+id/tvSelectedBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Brand: "
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"/>
+
+        <Button
+            android:id="@+id/btnCancelBorrow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancel Borrow"
+            android:backgroundTint="@color/colorAccent"
+            android:textColor="@color/cardBackgroundColor"
+            android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

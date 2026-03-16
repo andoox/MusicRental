@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Music Rental</string>
+    <string name="price_per_month">%d$/month</string>
+    <string name="instrument_image_desc">Instrument image</string>
+</resources>
